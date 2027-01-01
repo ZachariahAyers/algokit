@@ -24,7 +24,7 @@ jobs:
           node --check demo/runtime.js
           node --check demo/app.js
           node demo/runtime.test.js
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0
 
